@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Spayke</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Manrope:wght@200..800&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="./output.css" />
+	</head>
+
+	<body
+		class="font-sans text-base min-h-screen text-white bg-dianne flex flex-col justify-between relative overflow-x-hidden"
+	>
+	<a href="0.html" class="fixed top-4 right-4 z-50 bg-canary hover:bg-white duration-300 rounded-full w-12 h-12 flex items-center justify-center group">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-nile group-hover:text-dianne">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+		<header class="h-[6.563rem] sm:h-[5.25rem] w-full border-b border-b-oracle">
+			<div class="app_container flex items-center justify-between h-full">
+				<div class="flex sm:items-center gap-3 sm:flex-row flex-col sm:gap-20">
+					<a href="#">
+						<img src="/assets/logo.svg" alt="logo" />
+					</a>
+					<div class="flex items-center gap-2">
+						<span class="bg-canary w-[0.938rem] h-[0.125rem] block"></span>
+						<p class="text-l">This is a text about this product</p>
+					</div>
+				</div>
+				<p class="opacity-50 text-sm lg:block hidden">
+					© 2025 Spayke. All rights reserved.
+				</p>
+			</div>
+		</header>
+		<main class="main flex flex-col justify-center items-center py-8">
+			<div
+				class="app_container flex items-center justify-between xl:gap-20 flex-col-reverse xl:flex-row"
+			>
+				<div class="w-full xl:max-w-[37.5rem]">
+					<h1 class="mb-2 sm:text-6xl text-5xl">Launching Soon</h1>
+					<p class="sm:text-xl text-lg mb-6 sm:mb-14">
+						Something great is coming! Sign up now to get early access.
+					</p>
+					<div class="xl:pr-[5.75rem] w-full">
+						<form
+							novalidate
+							class="flex items-center s:flex-row flex-col s:gap-0 gap-10 mb-8 relative"
+						>
+							<div class="w-full">
+								<input
+									class="peer pr-12 pl-6 placeholder:text-[#929292] text-black w-full h-14 outline-none border border-transparent hover:border-canary focus:border-canary duration-300 invalid:border-flamingo invalid:focus:border-flamingo invalid:hover:border-flamingo"
+									type="email"
+									id="email"
+									name="email"
+									placeholder="Enter your e-mail"
+								/>
+								<span
+									class="error-message text-flamingo absolute bottom-[-1.563rem] text-sm hidden left-0"
+									>Please enter a valid email address</span
+								>
+								<span
+									class="success-message text-canary absolute -bottom-[1.563rem] text-sm left-0 items-center gap-2 hidden"
+								>
+									<svg
+										xmlns="http://www.w3.org/2000/svg"
+										width="16"
+										height="17"
+										viewBox="0 0 16 17"
+										fill="none"
+									>
+										<path
+											fill-rule="evenodd"
+											clip-rule="evenodd"
+											d="M1.33331 8.49998C1.33331 4.82665 4.32665 1.83331 7.99998 1.83331C11.6733 1.83331 14.6666 4.82665 14.6666 8.49998C14.6666 12.1733 11.6733 15.1666 7.99998 15.1666C4.32665 15.1666 1.33331 12.1733 1.33331 8.49998ZM11.6799 7.13147C11.9728 6.83857 11.9728 6.3637 11.6799 6.07081C11.387 5.77791 10.9121 5.77791 10.6192 6.07081L7.14954 9.54047L5.67987 8.07081C5.38697 7.77791 4.9121 7.77791 4.61921 8.07081C4.32631 8.3637 4.32631 8.83857 4.61921 9.13147L7.14954 11.6618L11.6799 7.13147Z"
+											fill="#C5FB63"
+										/></svg
+									>Great! Your e-mail was successfully submitted
+								</span>
+							</div>
+							<button
+								class="text-[#1D252C] h-14 bg-canary s:w-[12.5rem] w-full flex-shrink-0 font-medium hover:bg-[#111111] duration-300 hover:text-white active:text-canary"
+							>
+								Get Early Access
+							</button>
+						</form>
+						<p class="opacity-80">No spam. Just the important stuff</p>
+						<div class="bg-oracle w-full h-[0.063rem] my-6 sm:my-12"></div>
+						<div
+							class="flex items-center gap-3 h-[1.875rem] sm:text-xl text-lg"
+						>
+							<svg
+								xmlns="http://www.w3.org/2000/svg"
+								width="20"
+								height="30"
+								viewBox="0 0 20 30"
+								fill="none"
+							>
+								<g clip-path="url(#clip0_6_449)">
+									<path
+										fill-rule="evenodd"
+										clip-rule="evenodd"
+										d="M0.380448 13.4356L4.67139 14.8337C4.74371 14.8463 4.81797 14.8418 4.88823 14.8205L4.89111 14.8187C5.88157 14.1932 14.709 8.61881 15.2187 8.4313C15.2989 8.40698 15.3587 8.43438 15.3429 8.48991C15.1385 9.20668 7.45714 16.0344 7.45714 16.0344C7.45714 16.0344 7.42613 16.0698 7.4077 16.1133L7.3996 16.1085L6.99916 20.3642C6.99916 20.3642 6.83154 21.6683 8.13526 20.3642C9.05356 19.4457 9.94417 18.6753 10.3905 18.3001C11.8656 19.3186 13.4535 20.4455 14.1385 21.0347C14.2533 21.146 14.3893 21.2332 14.5384 21.2909C14.6876 21.3486 14.8468 21.3757 15.0066 21.3705C15.657 21.346 15.8386 20.6316 15.8386 20.6316C15.8386 20.6316 18.8727 8.42251 18.9741 6.78663C18.978 6.72463 18.9824 6.67133 18.9864 6.62289C18.9927 6.54621 18.998 6.48171 18.9988 6.41418C19.0041 6.28682 18.9916 6.15934 18.9616 6.03543C18.9464 5.96528 18.9128 5.90044 18.8642 5.84753C18.8157 5.79463 18.754 5.75557 18.6854 5.73434C18.4082 5.62899 17.9382 5.78738 17.9382 5.78738C17.9382 5.78738 1.29121 11.7707 0.340449 12.4335C0.135323 12.5757 0.0667525 12.6585 0.0327602 12.7558C-0.132366 13.2276 0.380448 13.4356 0.380448 13.4356Z"
+										fill="white"
+									/>
+								</g>
+								<defs>
+									<clipPath id="clip0_6_449">
+										<rect width="20" height="30" fill="white" />
+									</clipPath>
+								</defs>
+							</svg>
+							<p class="h-full">Contact Us:</p>
+							<a class="h-full" href="https://t.me/spayke_team" target="_blank"
+								>@spayke_team</a
+							>
+						</div>
+					</div>
+				</div>
+				<img class="xl:max-w-[40vw]" src="/assets/heroImg.png" alt="hero" />
+			</div>
+		</main>
+		<footer
+			class="xl:fixed mt-auto relative w-full bottom-0 sm:pb-0 pb-4 sm:h-auto h-[6.25rem] s:h-[7.5rem] flex items-end justify-center"
+		>
+			<img class="w-full sm:block hidden" src="/assets/line.png" alt="line" />
+			<img
+				class="w-full sm:hidden block absolute top-[-4.375rem] xs:top-[-6.25rem] left-0"
+				src="/assets/lineMob.png"
+				alt="line"
+			/>
+			<p class="opacity-50 text-sm sm:hidden block text-center">
+				© 2025 Spayke. All rights reserved.
+			</p>
+		</footer>
+
+		<script src="./script.js"></script>
+	</body>
+</html>
